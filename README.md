@@ -89,6 +89,9 @@ Before starting testing, ensure the following:
 5. **Fill Test Summary**
    - After test execution, update `TestSummary_DemoBlaze.docx`
    - Include total, pass/fail stats, and overall result
+  
+
+This project was created for learning and portfolio purposes, based on publicly available demo websites (DemoBlaze).
 
 ---
 
@@ -98,6 +101,7 @@ Before starting testing, ensure the following:
 GitHub: [@soni-shivangi](https://github.com/soni-shivangi )
 
 ---
+
 
 
 
